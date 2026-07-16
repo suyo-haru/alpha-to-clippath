@@ -33,9 +33,9 @@ console.log(result.svg);    // <svg>...</svg> 文字列
 console.log(result.viewBox); // 例: "0 0 512 512"
 ```
 
-## ブラウザサンプル (CSS clip-path)
+## [ブラウザサンプル (CSS clip-path)](https://suyo-haru.github.io/alpha-to-clippath/demo.html)
 
-`src/demo.html` をブラウザで開くと、`src/test.png` のアルファ領域から `clip-path: path(...)` を生成して画像に適用する。
+`demo.html` をブラウザで開くと、`test/test.png` のアルファ領域から `clip-path: path(...)` を生成して画像に適用する。
 
 - 不透明/半透明部分: 画像本体として表示・クリックを受ける
 - 透明部分: クリップ外になるので背後要素のクリックが通る

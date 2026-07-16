@@ -1,4 +1,4 @@
-import { alphaToClipPath } from "./alpha-to-clippath.mjs";
+import { alphaToClipPath } from "./index.mjs";
 
 /**
  * @type {HTMLImageElement}

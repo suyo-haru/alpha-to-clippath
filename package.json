@@ -1,0 +1,17 @@
+{
+  "name": "alpha-to-clippath",
+  "version": "0.0.1",
+  "description": "Generate SVG path data from image alpha channel using Web APIs",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "svg",
+    "alpha",
+    "clippath",
+    "image",
+    "dom"
+  ]
+}

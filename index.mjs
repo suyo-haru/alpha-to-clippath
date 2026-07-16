@@ -1,0 +1,1 @@
+export { alphaToClipPath } from "./src/alpha-to-clippath.mjs";
